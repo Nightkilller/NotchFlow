@@ -5,23 +5,52 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Features & Capabilities — NotchFlow</title>
     <meta name="description" content="Explore the complete verified feature set of NotchFlow: notch docking, on-device voice tracking, auto-shrink, and native SwiftUI macOS performance." />
+    <meta property="og:site_name" content="NotchFlow" />
     <meta property="og:title" content="Features & Capabilities — NotchFlow" />
     <meta property="og:description" content="Explore the complete verified feature set of NotchFlow: notch docking, on-device voice tracking, auto-shrink, and native SwiftUI macOS performance." />
     <meta property="og:image" content="https://notchflow.vercel.app/assets/banner.png" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="520" />
+    <meta property="og:image:alt" content="NotchFlow speech-synchronized teleprompter anchored under the MacBook camera notch" />
     <meta property="og:url" content="https://notchflow.vercel.app/features/" />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Features & Capabilities — NotchFlow" />
     <meta name="twitter:description" content="Explore the complete verified feature set of NotchFlow: notch docking, on-device voice tracking, auto-shrink, and native SwiftUI macOS performance." />
     <meta name="twitter:image" content="https://notchflow.vercel.app/assets/banner.png" />
+    <meta name="twitter:image:alt" content="NotchFlow speech-synchronized teleprompter anchored under the MacBook camera notch" />
     <link rel="canonical" href="https://notchflow.vercel.app/features/" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png" />
     <link rel="icon" type="image/png" href="/assets/logo.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" />
     <link rel="stylesheet" href="/styles.css" />
     <link rel="stylesheet" href="/page.css" />
     <!-- Google AdSense -->
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4982175209260588"
          crossorigin="anonymous"></script>
-
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://notchflow.vercel.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Features",
+      "item": "https://notchflow.vercel.app/features/"
+    }
+  ]
+}
+    </script>
 
     <!-- Vercel Web Analytics & Speed Insights -->
     <script>
@@ -36,7 +65,7 @@
       <!-- Navigation -->
       <section data-component="top">
         <a href="/" class="brand-link">
-          <img src="/assets/logo.png" alt="NotchFlow" class="brand-logo-img" />
+          <img src="/assets/logo-nav.png" alt="NotchFlow" class="brand-logo-img" width="32" height="32" decoding="async" />
           <span class="brand-name">NotchFlow</span>
         </a>
         <nav data-component="nav-desktop">
@@ -96,6 +125,7 @@
             <p>
               NotchFlow is built specifically to address the disconnection between digital presentation scripts and human audience engagement. Rather than forcing speakers to glance away from the camera lens to read a second monitor, physical cue cards, or an awkward desktop window, NotchFlow operates directly at the physical bezel level of modern MacBook displays.
             </p>
+            <img src="/assets/banner.webp" alt="NotchFlow speech-synchronized macOS teleprompter anchored directly beneath the MacBook camera notch" width="1280" height="520" loading="lazy" decoding="async" style="width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--color-border-weak); margin: 16px 0 8px;" />
           </div>
         </section>
 
@@ -105,7 +135,7 @@
             NotchFlow queries the active display safe-area insets via macOS AppKit APIs (<code>NSScreen.safeAreaInsets</code>). On modern MacBook Pro and MacBook Air models featuring a camera cutout, NotchFlow anchors its reading pod seamlessly beneath the notch, utilizing continuous corner curvatures that mirror the hardware display radius.
           </p>
           <div class="use-cases">
-            <h4>Practical Applications</h4>
+            <h3>Practical Applications</h3>
             <ul>
               <li><strong>Remote Keynotes & Webinars:</strong> Look directly into the audience without shifting your gaze downward.</li>
               <li><strong>External Monitor Support:</strong> On notchless displays or secondary screens, NotchFlow intelligently centers itself along the top bezel with smooth pill rounding.</li>
@@ -119,7 +149,7 @@
             Unlike mechanical teleprompters that roll at an arbitrary words-per-minute speed, NotchFlow tracks your actual speech cadence. Leveraging Apple's on-device Speech framework (<code>SFSpeechRecognizer</code>), it aligns recognized phonemes and words against your pre-loaded script using a fuzzy matching sliding window.
           </p>
           <div class="use-cases">
-            <h4>Practical Applications</h4>
+            <h3>Practical Applications</h3>
             <ul>
               <li><strong>Ad-Libbing & Pauses:</strong> Drink water or answer a sudden question during a pitch; NotchFlow holds your place and resumes precisely when you speak the next sentence.</li>
               <li><strong>Variable Cadence:</strong> Speed up through familiar introductions or slow down during complex financial figures without touching a remote control.</li>

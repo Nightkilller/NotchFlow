@@ -5,23 +5,140 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Frequently Asked Questions — NotchFlow</title>
     <meta name="description" content="Comprehensive FAQ for NotchFlow: compatibility requirements, on-device speech synchronization, privacy guarantees, resizing, and troubleshooting." />
+    <meta property="og:site_name" content="NotchFlow" />
     <meta property="og:title" content="Frequently Asked Questions — NotchFlow" />
     <meta property="og:description" content="Comprehensive FAQ for NotchFlow: compatibility requirements, on-device speech synchronization, privacy guarantees, resizing, and troubleshooting." />
     <meta property="og:image" content="https://notchflow.vercel.app/assets/banner.png" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="520" />
+    <meta property="og:image:alt" content="NotchFlow speech-synchronized teleprompter anchored under the MacBook camera notch" />
     <meta property="og:url" content="https://notchflow.vercel.app/faq/" />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Frequently Asked Questions — NotchFlow" />
     <meta name="twitter:description" content="Comprehensive FAQ for NotchFlow: compatibility requirements, on-device speech synchronization, privacy guarantees, resizing, and troubleshooting." />
     <meta name="twitter:image" content="https://notchflow.vercel.app/assets/banner.png" />
+    <meta name="twitter:image:alt" content="NotchFlow speech-synchronized teleprompter anchored under the MacBook camera notch" />
     <link rel="canonical" href="https://notchflow.vercel.app/faq/" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png" />
     <link rel="icon" type="image/png" href="/assets/logo.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" />
     <link rel="stylesheet" href="/styles.css" />
     <link rel="stylesheet" href="/page.css" />
     <!-- Google AdSense -->
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4982175209260588"
          crossorigin="anonymous"></script>
-
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://notchflow.vercel.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "FAQ",
+      "item": "https://notchflow.vercel.app/faq/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does NotchFlow work on Macs without a physical camera notch?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. While NotchFlow is geometrically tailored to hug the notch cutout of modern MacBook Pro and MacBook Air laptops, it works equally well on notchless Mac models (such as the 13-inch M1/M2 MacBook Pro, Mac mini, Mac Studio, or iMac) and external monitors. On notchless displays, NotchFlow cleanly anchors top-center with continuous rounded pill corners."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which macOS versions and processors are supported?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "NotchFlow requires macOS 14.0 (Sonoma), macOS 15.0 (Sequoia), or later running on an Apple Silicon Mac (M1, M2, M3, M4). Intel-based Macs are not officially supported because voice-paced synchronization relies on Apple Silicon Neural Engine matrix coprocessors for sub-millisecond local speech evaluation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does NotchFlow ask for Microphone permission?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "NotchFlow uses your Mac's microphone strictly to listen to your voice and pace the teleprompter script to your natural speech. Speech recognition is handled locally by macOS's native SpeechKit framework."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does my voice or script ever leave my computer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Never. NotchFlow runs 100% offline. No audio streams, audio snippets, or script files are ever sent to external cloud servers, third-party analytics providers, or telemetry endpoints. You can run presentations with your Wi-Fi completely disconnected."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens if I pause, cough, or ad-lib during my presentation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "NotchFlow's synchronization engine tracks your forward progress through the script using a forward confirmation window. If you pause, take a sip of water, or answer an audience question, the prompter holds your place. When you resume speaking words from your script, it automatically detects the match and continues scrolling seamlessly."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I resize the teleprompter window?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. You can hover over any edge or corner of the NotchFlow window and drag to adjust its dimensions. The width can be adjusted from 380 pt to 950 pt, and the height from 180 pt to 650 pt. NotchFlow remembers your custom dimensions across application launches."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Idle Auto-Shrink mode?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "When you move your pointer away from the prompter window while presenting, NotchFlow gently transitions into a compact 2-line glance bar so it does not obstruct your presentation slides, video feed, or notes. Moving your pointer back over the window instantly expands the full control interface."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What document formats can I import?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "NotchFlow natively imports Plain Text (.txt), Markdown (.md), and PDF (.pdf) documents. During import, NotchFlow automatically cleans up formatting characters, headers, page numbers, and unnecessary line breaks."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I install NotchFlow?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can install NotchFlow by downloading the official disk image (NotchFlow-Installer.dmg), opening it, and dragging the NotchFlow icon into your /Applications folder. You can also build from source or install via Homebrew once the cask is registered."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should I do if speech recognition stops following my voice?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "First, verify that your active microphone is selected correctly in macOS System Settings > Sound > Input. Second, ensure that NotchFlow has microphone permission enabled in macOS System Settings > Privacy & Security > Microphone."
+      }
+    }
+  ]
+}
+    </script>
 
     <!-- Vercel Web Analytics & Speed Insights -->
     <script>
@@ -36,7 +153,7 @@
       <!-- Navigation -->
       <section data-component="top">
         <a href="/" class="brand-link">
-          <img src="/assets/logo.png" alt="NotchFlow" class="brand-logo-img" />
+          <img src="/assets/logo-nav.png" alt="NotchFlow" class="brand-logo-img" width="32" height="32" decoding="async" />
           <span class="brand-name">NotchFlow</span>
         </a>
         <nav data-component="nav-desktop">

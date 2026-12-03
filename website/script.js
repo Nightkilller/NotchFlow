@@ -113,6 +113,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // 6. Video Controls
   const video = document.getElementById('promoVideo');
   const playBtn = document.getElementById('playBtn');
+  const centerPlayBtn = document.getElementById('centerPlayBtn');
   const muteBtn = document.getElementById('muteBtn');
 
   const playSvg = `
@@ -138,19 +139,37 @@ document.addEventListener('DOMContentLoaded', () => {
   if (video && playBtn && muteBtn) {
     video.muted = true;
     muteBtn.innerHTML = mutedSvg;
-    playBtn.innerHTML = video.paused ? playSvg : pauseSvg;
+
+    const syncPlayUI = () => {
+      const isPaused = video.paused;
+      playBtn.innerHTML = isPaused ? playSvg : pauseSvg;
+      if (centerPlayBtn) {
+        centerPlayBtn.classList.toggle('hidden', !isPaused);
+      }
+    };
+
+    const togglePlay = () => {
+      if (video.paused) {
+        video.play().then(syncPlayUI).catch(console.warn);
+      } else {
+        video.pause();
+        syncPlayUI();
+      }
+    };
+
+    syncPlayUI();
 
     playBtn.addEventListener('click', (e) => {
       e.stopPropagation();
-      if (video.paused) {
-        video.play().then(() => {
-          playBtn.innerHTML = pauseSvg;
-        }).catch(console.warn);
-      } else {
-        video.pause();
-        playBtn.innerHTML = playSvg;
-      }
+      togglePlay();
     });
+
+    if (centerPlayBtn) {
+      centerPlayBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        togglePlay();
+      });
+    }
 
     muteBtn.addEventListener('click', (e) => {
       e.stopPropagation();
@@ -159,23 +178,9 @@ document.addEventListener('DOMContentLoaded', () => {
       muteBtn.setAttribute('title', video.muted ? 'Unmute' : 'Mute');
     });
 
-    video.addEventListener('click', () => {
-      if (video.paused) {
-        video.play();
-        playBtn.innerHTML = pauseSvg;
-      } else {
-        video.pause();
-        playBtn.innerHTML = playSvg;
-      }
-    });
-
-    video.addEventListener('play', () => {
-      playBtn.innerHTML = pauseSvg;
-    });
-
-    video.addEventListener('pause', () => {
-      playBtn.innerHTML = playSvg;
-    });
+    video.addEventListener('click', togglePlay);
+    video.addEventListener('play', syncPlayUI);
+    video.addEventListener('pause', syncPlayUI);
   }
 
   // 7. Mobile Menu Toggle

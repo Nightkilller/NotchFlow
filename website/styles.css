@@ -1,7 +1,5 @@
 /* NotchFlow — Styled after OpenCode.ai (https://opencode.ai/) */
 
-@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
-
 :root {
   --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 
@@ -715,6 +713,38 @@ p {
   background: rgba(0, 0, 0, 0.9);
 }
 
+.video-center-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(15, 15, 15, 0.82);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+  padding: 12px 20px;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-mono);
+  font-size: 13.5px;
+  font-weight: 500;
+  cursor: pointer;
+  z-index: 10;
+  transition: background 0.15s ease, transform 0.15s ease, opacity 0.2s ease;
+}
+
+.video-center-play:hover {
+  background: rgba(0, 0, 0, 0.95);
+  transform: translate(-50%, -50%) scale(1.03);
+}
+
+.video-center-play.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
 /* Section Title Generic Pattern */
 [data-slot="section-title"] {
   margin-bottom: 32px;
@@ -737,6 +767,7 @@ p {
   line-height: 190%;
 }
 
+[data-slot="section-title"] h2,
 [data-slot="section-title"] h3 {
   font-size: clamp(1.15rem, 3.5vw, 1.35rem);
   font-weight: 700;
@@ -746,6 +777,7 @@ p {
 }
 
 @media (max-width: 48rem) {
+  [data-slot="section-title"] h2,
   [data-slot="section-title"] h3 {
     font-size: 1.2rem;
     margin-bottom: 6px;
