@@ -75,7 +75,7 @@
       <!-- Top Sticky Navigation -->
       <section data-component="top">
         <a href="/" class="brand-link">
-          <img src="/assets/logo-nav.png" alt="NotchFlow" class="brand-logo-img" width="32" height="32" decoding="async" />
+          <img src="/assets/logo-nav.png" alt="NotchFlow macOS notch teleprompter logo" class="brand-logo-img" width="32" height="32" decoding="async" />
           <span class="brand-name">NotchFlow</span>
         </a>
 
@@ -310,12 +310,17 @@
             </li>
           </ul>
 
-          <a href="./downloads/NotchFlow-Installer.dmg" download>
-            <span>Download NotchFlow (DMG)</span>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M5 12h14M12 5l7 7-7 7"/>
-            </svg>
-          </a>
+          <div class="what-actions">
+            <a href="./downloads/NotchFlow-Installer.dmg" data-slot="primary-btn" download>
+              <span>Download NotchFlow (DMG)</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+            <a href="/features" data-slot="secondary-btn">
+              <span>See all NotchFlow features</span>
+            </a>
+          </div>
         </section>
 
         <!-- Technical Specs / Architecture Section -->
@@ -374,6 +379,10 @@
               </div>
             </div>
           </div>
+
+          <p style="margin-top: 24px;">
+            <a href="/blog/building-notch-teleprompter-swiftui" class="link-arrow">Read how NotchFlow builds a MacBook notch teleprompter in SwiftUI &rarr;</a>
+          </p>
         </section>
 
         <!-- FAQ Section -->
@@ -429,6 +438,10 @@
               </div>
             </li>
           </ul>
+
+          <p style="margin-top: 20px;">
+            <a href="/faq" class="link-arrow">Read all NotchFlow FAQs &rarr;</a>
+          </p>
         </section>
 
         <!-- Final Zen CTA Section -->

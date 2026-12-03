@@ -849,7 +849,7 @@ p {
   margin-right: 12px;
 }
 
-[data-component="what"] a {
+[data-component="what"] > a {
   background: var(--color-background-strong);
   color: var(--color-text-inverted) !important;
   padding: 10px 20px;
@@ -868,13 +868,30 @@ p {
 }
 
 @media (max-width: 32rem) {
-  [data-component="what"] a {
+  [data-component="what"] > a {
     width: 100%;
   }
 }
 
-[data-component="what"] a:hover {
+[data-component="what"] > a:hover {
   background: var(--color-background-strong-hover);
+}
+
+[data-component="what"] .what-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 32px;
+}
+
+@media (max-width: 32rem) {
+  [data-component="what"] .what-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    margin-top: 24px;
+  }
 }
 
 /* Growth & Stats Section (Fig 1, Fig 2, Fig 3, Fig 4 - Aligned 2x2 Clean Grid) */
