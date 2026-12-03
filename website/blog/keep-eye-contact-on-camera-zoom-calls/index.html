@@ -6,11 +6,12 @@
     <title>Keep Eye Contact on Camera in Zoom Calls — NotchFlow</title>
     <meta name="description" content="Learn practical techniques to keep natural eye contact on Zoom, Google Meet, and Teams calls without staring awkwardly at your laptop camera." />
     <meta property="og:site_name" content="NotchFlow" />
+    <meta property="og:locale" content="en_US" />
     <meta property="og:title" content="Keep Eye Contact on Camera in Zoom Calls — NotchFlow" />
     <meta property="og:description" content="Learn practical techniques to keep natural eye contact on Zoom, Google Meet, and Teams calls without staring awkwardly at your laptop camera." />
     <meta property="og:image" content="https://notchflow.vercel.app/assets/banner.png" />
-    <meta property="og:image:width" content="1280" />
-    <meta property="og:image:height" content="520" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="NotchFlow speech-synchronized teleprompter anchored under the MacBook camera notch" />
     <meta property="og:url" content="https://notchflow.vercel.app/blog/keep-eye-contact-on-camera-zoom-calls/" />
     <meta property="og:type" content="article" />
@@ -20,9 +21,11 @@
     <meta name="twitter:image" content="https://notchflow.vercel.app/assets/banner.png" />
     <meta name="twitter:image:alt" content="NotchFlow speech-synchronized teleprompter anchored under the MacBook camera notch" />
     <link rel="canonical" href="https://notchflow.vercel.app/blog/keep-eye-contact-on-camera-zoom-calls/" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png" />
     <link rel="icon" type="image/png" href="/assets/logo.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" media="print" onload="this.media='all'" />
@@ -61,13 +64,14 @@
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "TechArticle",
+  "@type": "BlogPosting",
   "headline": "How to Keep Eye Contact on Camera During Zoom Calls",
   "description": "Learn practical techniques to keep natural eye contact on Zoom, Google Meet, and Teams calls without staring awkwardly at your laptop camera.",
   "image": "https://notchflow.vercel.app/assets/banner.png",
   "author": {
     "@type": "Person",
-    "name": "Aditya Gupta"
+    "name": "Aditya Gupta",
+    "url": "https://notchflow.vercel.app/about/"
   },
   "publisher": {
     "@type": "Organization",
@@ -75,7 +79,7 @@
     "url": "https://notchflow.vercel.app/"
   },
   "datePublished": "2026-12-02",
-  "dateModified": "2026-12-02",
+  "dateModified": "2026-12-04",
   "mainEntityOfPage": "https://notchflow.vercel.app/blog/keep-eye-contact-on-camera-zoom-calls/"
 }
     </script>
@@ -108,7 +112,7 @@
               <li><a href="/faq">FAQ</a></li>
               <li><a href="/about">About</a></li>
               <li>
-                <a href="/downloads/NotchFlow-Installer.dmg" class="btn" data-slot="cta-button" download>
+                <a href="https://github.com/Nightkilller/NotchFlow/releases/download/v1.0.0/NotchFlow-Installer.dmg" class="btn" data-slot="cta-button" download>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                     <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                     <polyline points="7 10 12 15 17 10"></polyline>
@@ -156,7 +160,7 @@
           <li><a href="/about">About</a></li>
           <li><a href="/contact">Contact</a></li>
           <li><a href="https://github.com/Nightkilller/NotchFlow" target="_blank" rel="noopener">GitHub</a></li>
-          <li><a href="/downloads/NotchFlow-Installer.dmg" download>Download DMG</a></li>
+          <li><a href="https://github.com/Nightkilller/NotchFlow/releases/download/v1.0.0/NotchFlow-Installer.dmg" download>Download DMG</a></li>
         </ul>
       </div>
 
@@ -176,14 +180,29 @@
 
         <section class="content-section">
           <div class="prose">
+            <nav class="toc" aria-label="Table of Contents">
+              <div class="toc-title">Table of Contents</div>
+              <ol>
+                <li><a href="#parallax">1. Shrink the Parallax Gap Near Your Camera Lens</a></li>
+                <li><a href="#eye-level">2. Raise Your MacBook to Eye Level</a></li>
+                <li><a href="#anchor-notch">3. Anchor Meeting Notes Right Under the Notch</a></li>
+                <li><a href="#rule-70-30">4. Stop Staring—Use the 70/30 Rule</a></li>
+                <li><a href="#self-view">5. Turn Off Self-View (or Hide It)</a></li>
+                <li><a href="#lighting">6. Clean Up Desk Lighting Behind the Screen</a></li>
+                <li><a href="#dual-monitors">7. Handling Dual-Monitor Setups</a></li>
+                <li><a href="#pauses">8. Practice Deliberate Pauses</a></li>
+                <li><a href="#checklist">Quick Pre-Call Checklist</a></li>
+              </ol>
+            </nav>
+
             <p>
               Every remote worker has experienced the odd disconnect of video calls: you look directly at a colleague's face in Zoom to pay attention, yet on their screen, it looks like you are staring down at your keyboard or off to the side of the room.
             </p>
             <p>
-              This happens because of simple camera geometry. On a laptop or external monitor, your webcam lens sits at the top edge of the bezel while video thumbnails, chat sidebars, and speaker notes sit several inches lower. Fortunately, a few small adjustments in setup and habits fix almost all of it without requiring you to stare robotically into a piece of glass for an hour.
+              This happens because of simple camera geometry. On a laptop or external monitor, your webcam lens sits at the top edge of the bezel while video thumbnails, chat sidebars, and speaker notes sit several inches lower. Fortunately, a few small adjustments in setup and a dedicated <a href="/teleprompter-for-zoom">teleprompter for Zoom calls</a> fix almost all of it without requiring you to stare robotically into a piece of glass for an hour.
             </p>
 
-            <h2>1. Shrink the Parallax Gap Near Your Camera Lens</h2>
+            <h2 id="parallax">1. Shrink the Parallax Gap Near Your Camera Lens</h2>
             <p>
               Human eyes reliably detect whether someone is looking within roughly 3 to 5 degrees of a camera lens. When your Zoom or Google Meet window fills an entire 16-inch MacBook display—or worse, sits on a large 27-inch monitor while your laptop webcam records from below—the vertical viewing angle stretches to 15 degrees or more.
             </p>
@@ -192,7 +211,7 @@
               Drag your Zoom or Meet window out of full-screen mode, resize it horizontally so it stays relatively narrow, and snap it directly against the top center edge beneath your camera. Better yet, switch Zoom to <strong>Speaker View</strong> instead of Gallery View during important conversations so the person talking always appears directly below the lens.
             </p>
 
-            <h2>2. Raise Your MacBook to Eye Level</h2>
+            <h2 id="eye-level">2. Raise Your MacBook to Eye Level</h2>
             <p>
               Laptop screens sit too low on flat desks. When the camera looks up at your chin, every downward glance toward notes exaggerates the angle of your eyelids—making it look as though your eyes are nearly closed.
             </p>
@@ -200,15 +219,15 @@
               Use a simple laptop stand or even a stack of hardcover books to raise your MacBook camera to roughly eye height (pairing with an external keyboard/trackpad if available). An eye-level lens instantly creates a calmer, more natural posture even before you touch any software.
             </p>
 
-            <h2>3. Anchor Meeting Notes Right Under the Notch</h2>
+            <h2 id="anchor-notch">3. Anchor Meeting Notes Right Under the Notch</h2>
             <p>
               Client pitches, quarterly business reviews, and job interviews often require key metrics, customer quotes, or structured talking points. Keeping those notes in a separate window off to the side forces repetitive side-to-side head turns.
             </p>
             <p>
-              Anchoring short bullet points directly below the camera cutout closes the gap almost completely. Using <a href="/">NotchFlow on your MacBook</a>, you can paste a brief outline or full talking points into a narrow floating pod right beneath the notch. When you hover out of the window, NotchFlow's idle auto-shrink hides controls so your face-to-face call stays uncluttered, and its <a href="/blog/what-is-speech-synced-teleprompter">speech-synced highlighting</a> advances naturally only while you speak.
+              Anchoring short bullet points directly below the camera cutout closes the gap almost completely. Using <a href="/notch-teleprompter">NotchFlow docked beneath your MacBook notch</a>, you can paste a brief outline or full talking points into a narrow floating pod right below the lens. When you hover out of the window, NotchFlow's idle auto-shrink hides controls so your face-to-face call stays uncluttered, and its <a href="/voice-activated-teleprompter-mac">speech-synced highlighting</a> advances naturally only while you speak.
             </p>
 
-            <h2>4. Stop Staring—Use the 70/30 Rule</h2>
+            <h2 id="rule-70-30">4. Stop Staring—Use the 70/30 Rule</h2>
             <p>
               Unblinking, unbroken eye contact on a webcam feels just as unnatural as looking away constantly. In real in-person conversations, people glance away briefly while thinking or recalling details, and return eye contact when making an important point or listening closely.
             </p>
@@ -217,7 +236,7 @@
               <li><strong>Look naturally at faces (~30% and while listening):</strong> Glance comfortably down to read facial expressions, shared slides, and chat messages when others are speaking.</li>
             </ul>
 
-            <h2>5. Turn Off Self-View (or Hide It)</h2>
+            <h2 id="self-view">5. Turn Off Self-View (or Hide It)</h2>
             <p>
               One hidden culprit behind poor Zoom eye contact is your own video preview tile. Humans are wired to check their own posture, lighting, and facial expressions in mirrors—pulling your gaze repeatedly toward whichever corner holds your self-view box.
             </p>
@@ -225,12 +244,12 @@
               In Zoom, hover over your own video square, click the three-dot menu, and select <strong>Hide Self View</strong>. Check your framing during the first five seconds of the call, then turn self-view off so your focus stays on the conversation and your notes.
             </p>
 
-            <h2>6. Clean Up Desk Lighting Behind the Screen</h2>
+            <h2 id="lighting">6. Clean Up Desk Lighting Behind the Screen</h2>
             <p>
               If the room behind your webcam is dark while your screen blasts pure white slides at 100% brightness, every scroll creates a harsh white reflection in your eyes and glasses—making tiny eye movements far more obvious. Lower screen brightness slightly, face a soft window or desk lamp, or switch floating utilities like NotchFlow into its Pure Black theme.
             </p>
 
-            <h2>7. Handling Dual-Monitor Setups Without Sideways Head Turns</h2>
+            <h2 id="dual-monitors">7. Handling Dual-Monitor Setups Without Sideways Head Turns</h2>
             <p>
               A common trap on multi-display desks is placing an external webcam above your 27-inch monitor while opening Zoom on the laptop beside it—or vice versa. Every time you glance between screens, viewers see the side of your face instead of your eyes.
             </p>
@@ -238,24 +257,39 @@
               The fix is simple: keep your video call window and your speaking notes on whichever physical display holds your active camera. If you present from a large external screen using your MacBook camera in clamshell-open mode, set the MacBook directly centered beneath the external monitor and keep your camera-facing call window at the top center of the MacBook display, or mount a dedicated webcam at the top center of the main monitor and let <a href="/docs/requirements">NotchFlow align top-center on external displays</a>.
             </p>
 
-            <h2>8. Practice Pauses Instead of Racing Through Silence</h2>
+            <h2 id="pauses">8. Practice Pauses Instead of Racing Through Silence</h2>
             <p>
               When remote callers feel nervous about camera silence, they rush phrases together and lose vocal warmth. Leaving small breathing gaps between sentences gives listeners time to react and keeps your eyes steady instead of darting forward to see what comes next.
             </p>
 
-            <h2>Quick Pre-Call Checklist</h2>
+            <h2 id="checklist">Quick Pre-Call Checklist</h2>
             <ol>
               <li>Raise the laptop camera close to eye level.</li>
               <li>Pin your Zoom/Meet speaker window top-center directly beneath the webcam.</li>
-              <li>Stage key talking points right under the bezel using <a href="/docs/getting-started">NotchFlow's notch-aligned prompter</a>.</li>
+              <li>Stage key talking points right under the bezel using <a href="/teleprompter-for-zoom">NotchFlow's Zoom teleprompter setup</a>.</li>
               <li>Hide Self View after checking initial framing.</li>
             </ol>
             <p>
-              If you are preparing for a high-stakes conversation soon, combine these camera habits with our practical <a href="/blog/teleprompter-tips-interviews-presentations">teleprompter tips for interviews and presentations</a>.
+              If you are preparing for a high-stakes conversation soon, combine these camera habits with our practical <a href="/blog/teleprompter-tips-interviews-presentations">teleprompter tips for interviews and presentations</a> or download <a href="/free-teleprompter-mac">NotchFlow free for Apple Silicon Mac</a>.
             </p>
           </div>
         </section>
       </main>
+
+      <!-- Footer Guides & Use Cases -->
+      <div data-component="footer-guides" role="navigation" aria-label="Guides and Use Cases">
+        <div class="guides-label">Guides &amp; Use Cases</div>
+        <div class="guides-links">
+          <a href="/notch-teleprompter">Notch Teleprompter for Mac</a>
+          <a href="/voice-activated-teleprompter-mac">Voice-Activated Teleprompter</a>
+          <a href="/free-teleprompter-mac">Free &amp; Open Source Mac Teleprompter</a>
+          <a href="/teleprompter-for-zoom">Teleprompter for Zoom Calls</a>
+          <a href="/teleprompter-for-mac">Teleprompter for Mac Overview</a>
+          <a href="/blog/best-free-teleprompter-apps-for-mac-2026">Best Free Mac Teleprompters (2026)</a>
+          <a href="/blog/keep-eye-contact-on-camera-zoom-calls">Zoom Eye Contact Guide</a>
+          <a href="/blog/building-notch-teleprompter-swiftui">SwiftUI Notch Architecture</a>
+        </div>
+      </div>
 
       <!-- Footer -->
       <footer data-component="footer">

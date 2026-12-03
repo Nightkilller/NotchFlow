@@ -3,26 +3,29 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Installation Guide — NotchFlow</title>
-    <meta name="description" content="How to install NotchFlow on macOS using the official DMG installer, Homebrew cask, or building directly from source." />
+    <title>Install Teleprompter on Mac (DMG &amp; Source) | NotchFlow</title>
+    <meta name="description" content="Step-by-step guide to installing NotchFlow v1.0.0 on Apple Silicon Macs using the 131 MB DMG installer or compiling directly from source. Download DMG." />
     <meta property="og:site_name" content="NotchFlow" />
-    <meta property="og:title" content="Installation Guide — NotchFlow" />
-    <meta property="og:description" content="How to install NotchFlow on macOS using the official DMG installer, Homebrew cask, or building directly from source." />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="Install Teleprompter on Mac (DMG &amp; Source) | NotchFlow" />
+    <meta property="og:description" content="Step-by-step guide to installing NotchFlow v1.0.0 on Apple Silicon Macs using the 131 MB DMG installer or compiling directly from source. Download DMG." />
     <meta property="og:image" content="https://notchflow.vercel.app/assets/banner.png" />
-    <meta property="og:image:width" content="1280" />
-    <meta property="og:image:height" content="520" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="NotchFlow speech-synchronized teleprompter anchored under the MacBook camera notch" />
     <meta property="og:url" content="https://notchflow.vercel.app/docs/installation/" />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Installation Guide — NotchFlow" />
-    <meta name="twitter:description" content="How to install NotchFlow on macOS using the official DMG installer, Homebrew cask, or building directly from source." />
+    <meta name="twitter:title" content="Install Teleprompter on Mac (DMG &amp; Source) | NotchFlow" />
+    <meta name="twitter:description" content="Step-by-step guide to installing NotchFlow v1.0.0 on Apple Silicon Macs using the 131 MB DMG installer or compiling directly from source. Download DMG." />
     <meta name="twitter:image" content="https://notchflow.vercel.app/assets/banner.png" />
     <meta name="twitter:image:alt" content="NotchFlow speech-synchronized teleprompter anchored under the MacBook camera notch" />
     <link rel="canonical" href="https://notchflow.vercel.app/docs/installation/" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png" />
     <link rel="icon" type="image/png" href="/assets/logo.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" media="print" onload="this.media='all'" />
@@ -87,7 +90,7 @@
               <li><a href="/faq">FAQ</a></li>
               <li><a href="/about">About</a></li>
               <li>
-                <a href="/downloads/NotchFlow-Installer.dmg" class="btn" data-slot="cta-button" download>
+                <a href="https://github.com/Nightkilller/NotchFlow/releases/download/v1.0.0/NotchFlow-Installer.dmg" class="btn" data-slot="cta-button" download>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                     <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                     <polyline points="7 10 12 15 17 10"></polyline>
@@ -135,7 +138,7 @@
           <li><a href="/about">About</a></li>
           <li><a href="/contact">Contact</a></li>
           <li><a href="https://github.com/Nightkilller/NotchFlow" target="_blank" rel="noopener">GitHub</a></li>
-          <li><a href="/downloads/NotchFlow-Installer.dmg" download>Download DMG</a></li>
+          <li><a href="https://github.com/Nightkilller/NotchFlow/releases/download/v1.0.0/NotchFlow-Installer.dmg" download>Download DMG</a></li>
         </ul>
       </div>
 
@@ -146,29 +149,36 @@
           </nav>
           <h1>Installation Guide</h1>
           <p class="subtitle">Multiple ways to install and update NotchFlow on macOS.</p>
+          <p class="download-meta">Version v1.0.0 &bull; 131 MB DMG &bull; macOS 14+ &bull; Last updated December 4, 2026</p>
         </section>
 
         <section class="content-section">
           <div class="prose">
             <h2>Method 1: Direct DMG Download (Recommended)</h2>
             <p>
-              The simplest and fastest method is to download the pre-compiled universal disk image:
+              The simplest and fastest method is to download the pre-compiled Apple Silicon disk image (<strong>v1.0.0, 131 MB</strong>):
+            </p>
+            <p>
+              <a href="https://github.com/Nightkilller/NotchFlow/releases/download/v1.0.0/NotchFlow-Installer.dmg" data-slot="primary-btn" download>
+                <span>Download NotchFlow-Installer.dmg (v1.0.0 · 131 MB)</span>
+              </a>
             </p>
             <ol>
-              <li>Download <code>NotchFlow-Installer.dmg</code> from the <a href="/">NotchFlow macOS download page</a> or the official <a href="https://github.com/Nightkilller/NotchFlow/releases" target="_blank" rel="noopener">GitHub Releases</a> page.</li>
+              <li>Download <code>NotchFlow-Installer.dmg</code> above or from the <a href="https://github.com/Nightkilller/NotchFlow/releases/tag/v1.0.0" target="_blank" rel="noopener">official GitHub Releases v1.0.0</a> page.</li>
               <li>Double-click the downloaded <code>.dmg</code> file to mount the disk image.</li>
               <li>Drag <strong>NotchFlow.app</strong> into the <strong>Applications</strong> shortcut folder.</li>
               <li>Eject the disk image from Finder.</li>
               <li>Open NotchFlow from Launchpad or Spotlight (<code>Cmd + Space</code> &gt; NotchFlow).</li>
             </ol>
 
-            <h2>Method 2: Homebrew Cask</h2>
+            <h2>Method 2: Homebrew Cask (Pending Publication)</h2>
+            <!-- [TODO] Confirm Homebrew cask registration before promoting brew install publicly; formulae.brew.sh API returned 404 -->
             <p>
-              For users who prefer managing software with Homebrew, you can install NotchFlow via terminal:
+              <em>[TODO — Cask pending verification]:</em> The <code>notchflow</code> cask is not yet published in the public <code>homebrew-cask</code> repository. Once approved and live, install and upgrade via terminal with:
             </p>
             <pre><code>brew install --cask notchflow</code></pre>
             <p>
-              To update NotchFlow in the future via Homebrew:
+              To update NotchFlow after the Homebrew cask is live:
             </p>
             <pre><code>brew upgrade --cask notchflow</code></pre>
 
@@ -199,6 +209,21 @@ cd NotchFlow
           </div>
         </section>
       </main>
+
+      <!-- Footer Guides & Use Cases -->
+      <div data-component="footer-guides" role="navigation" aria-label="Guides and Use Cases">
+        <div class="guides-label">Guides &amp; Use Cases</div>
+        <div class="guides-links">
+          <a href="/notch-teleprompter">Notch Teleprompter for Mac</a>
+          <a href="/voice-activated-teleprompter-mac">Voice-Activated Teleprompter</a>
+          <a href="/free-teleprompter-mac">Free &amp; Open Source Mac Teleprompter</a>
+          <a href="/teleprompter-for-zoom">Teleprompter for Zoom Calls</a>
+          <a href="/teleprompter-for-mac">Teleprompter for Mac Overview</a>
+          <a href="/blog/best-free-teleprompter-apps-for-mac-2026">Best Free Mac Teleprompters (2026)</a>
+          <a href="/blog/keep-eye-contact-on-camera-zoom-calls">Zoom Eye Contact Guide</a>
+          <a href="/blog/building-notch-teleprompter-swiftui">SwiftUI Notch Architecture</a>
+        </div>
+      </div>
 
       <!-- Footer -->
       <footer data-component="footer">

@@ -51,12 +51,9 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   // 3. DMG Trigger Download in Tabs
-  const isLocal = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1' || window.location.protocol === 'file:';
-  const dmgDownloadUrl = isLocal
-    ? './downloads/NotchFlow-Installer.dmg'
-    : 'https://github.com/Nightkilller/NotchFlow/releases/download/v1.0.0/NotchFlow-Installer.dmg';
+  const dmgDownloadUrl = 'https://github.com/Nightkilller/NotchFlow/releases/download/v1.0.0/NotchFlow-Installer.dmg';
 
-  // Ensure all download buttons use the appropriate URL
+  // Ensure all download buttons use the verified release URL
   document.querySelectorAll('a[download]').forEach((a) => {
     a.href = dmgDownloadUrl;
   });

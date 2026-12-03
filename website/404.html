@@ -3,11 +3,14 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Page Not Found — NotchFlow</title>
+    <title>Page Not Found (404) — NotchFlow Teleprompter for Mac</title>
+    <meta name="description" content="The requested NotchFlow page was not found. Return to the homepage, download NotchFlow v1.0.0 for macOS, or explore documentation and guides." />
     <meta name="robots" content="noindex, nofollow" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png" />
     <link rel="icon" type="image/png" href="/assets/logo.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" media="print" onload="this.media='all'" />
@@ -42,6 +45,11 @@
               <li><a href="/blog">Blog</a></li>
               <li><a href="/faq">FAQ</a></li>
               <li><a href="/about">About</a></li>
+              <li>
+                <a href="https://github.com/Nightkilller/NotchFlow/releases/download/v1.0.0/NotchFlow-Installer.dmg" class="btn" data-slot="cta-button" download>
+                  <span>Download DMG</span>
+                </a>
+              </li>
             </ul>
           </nav>
 
@@ -88,18 +96,50 @@
         <section class="page-header" style="padding-bottom: var(--vertical-padding); text-align: center;">
           <h1>404 — Page Not Found</h1>
           <p class="subtitle" style="max-width: 100%; margin-bottom: 28px;">
-            The page you are looking for does not exist or has been moved.
+            The page you are looking for does not exist or has been moved. Explore NotchFlow's main sections below.
           </p>
           <div style="display: flex; gap: 14px; justify-content: center; flex-wrap: wrap;">
             <a href="/" data-slot="primary-btn">
               <span>Back to Home</span>
             </a>
+            <a href="/features" data-slot="secondary-btn">
+              <span>Features</span>
+            </a>
             <a href="/docs" data-slot="secondary-btn">
               <span>Documentation</span>
+            </a>
+            <a href="/blog" data-slot="secondary-btn">
+              <span>Blog &amp; Guides</span>
+            </a>
+            <a href="/faq" data-slot="secondary-btn">
+              <span>FAQ</span>
             </a>
           </div>
         </section>
       </main>
+
+      <!-- Footer Guides & Use Cases -->
+      <div data-component="footer-guides" role="navigation" aria-label="Guides and Use Cases">
+        <div class="guides-label">Guides &amp; Use Cases</div>
+        <div class="guides-links">
+          <a href="/notch-teleprompter">Notch Teleprompter for Mac</a>
+          <a href="/voice-activated-teleprompter-mac">Voice-Activated Teleprompter</a>
+          <a href="/free-teleprompter-mac">Free &amp; Open Source Mac Teleprompter</a>
+          <a href="/teleprompter-for-zoom">Teleprompter for Zoom Calls</a>
+          <a href="/teleprompter-for-mac">Teleprompter for Mac Overview</a>
+          <a href="/blog/best-free-teleprompter-apps-for-mac-2026">Best Free Mac Teleprompters (2026)</a>
+          <a href="/blog/keep-eye-contact-on-camera-zoom-calls">Zoom Eye Contact Guide</a>
+          <a href="/blog/building-notch-teleprompter-swiftui">SwiftUI Notch Architecture</a>
+        </div>
+      </div>
+
+      <footer data-component="footer">
+        <div data-slot="cell"><a href="/features">Features</a></div>
+        <div data-slot="cell"><a href="/docs">Docs</a></div>
+        <div data-slot="cell"><a href="/blog">Blog</a></div>
+        <div data-slot="cell"><a href="/faq">FAQ</a></div>
+        <div data-slot="cell"><a href="/about">About</a></div>
+      </footer>
 
       <div data-component="legal">
         <span>&copy; 2026 NotchFlow</span>
@@ -121,4 +161,3 @@
     </script>
   </body>
 </html>
-

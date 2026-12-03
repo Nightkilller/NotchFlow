@@ -6,11 +6,12 @@
     <title>Build a MacBook Notch Teleprompter in SwiftUI — NotchFlow</title>
     <meta name="description" content="Technical architecture of NotchFlow: NSScreen notch geometry, SwiftUI animated states, SpeechKit streaming, and fuzzy Levenshtein script matching." />
     <meta property="og:site_name" content="NotchFlow" />
+    <meta property="og:locale" content="en_US" />
     <meta property="og:title" content="Build a MacBook Notch Teleprompter in SwiftUI — NotchFlow" />
     <meta property="og:description" content="Technical architecture of NotchFlow: NSScreen notch geometry, SwiftUI animated states, SpeechKit streaming, and fuzzy Levenshtein script matching." />
     <meta property="og:image" content="https://notchflow.vercel.app/assets/banner.png" />
-    <meta property="og:image:width" content="1280" />
-    <meta property="og:image:height" content="520" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="NotchFlow speech-synchronized teleprompter anchored under the MacBook camera notch" />
     <meta property="og:url" content="https://notchflow.vercel.app/blog/building-notch-teleprompter-swiftui/" />
     <meta property="og:type" content="article" />
@@ -20,9 +21,11 @@
     <meta name="twitter:image" content="https://notchflow.vercel.app/assets/banner.png" />
     <meta name="twitter:image:alt" content="NotchFlow speech-synchronized teleprompter anchored under the MacBook camera notch" />
     <link rel="canonical" href="https://notchflow.vercel.app/blog/building-notch-teleprompter-swiftui/" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png" />
     <link rel="icon" type="image/png" href="/assets/logo.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" media="print" onload="this.media='all'" />
@@ -61,13 +64,14 @@
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "TechArticle",
+  "@type": "BlogPosting",
   "headline": "How NotchFlow Works: Building a Notch Teleprompter in SwiftUI",
   "description": "Technical architecture of NotchFlow: NSScreen notch geometry, SwiftUI animated states, SpeechKit streaming, and fuzzy Levenshtein script matching.",
   "image": "https://notchflow.vercel.app/assets/banner.png",
   "author": {
     "@type": "Person",
-    "name": "Aditya Gupta"
+    "name": "Aditya Gupta",
+    "url": "https://notchflow.vercel.app/about/"
   },
   "publisher": {
     "@type": "Organization",
@@ -75,7 +79,7 @@
     "url": "https://notchflow.vercel.app/"
   },
   "datePublished": "2026-12-03",
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "mainEntityOfPage": "https://notchflow.vercel.app/blog/building-notch-teleprompter-swiftui/"
 }
     </script>
@@ -108,7 +112,7 @@
               <li><a href="/faq">FAQ</a></li>
               <li><a href="/about">About</a></li>
               <li>
-                <a href="/downloads/NotchFlow-Installer.dmg" class="btn" data-slot="cta-button" download>
+                <a href="https://github.com/Nightkilller/NotchFlow/releases/download/v1.0.0/NotchFlow-Installer.dmg" class="btn" data-slot="cta-button" download>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                     <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                     <polyline points="7 10 12 15 17 10"></polyline>
@@ -156,7 +160,7 @@
           <li><a href="/about">About</a></li>
           <li><a href="/contact">Contact</a></li>
           <li><a href="https://github.com/Nightkilller/NotchFlow" target="_blank" rel="noopener">GitHub</a></li>
-          <li><a href="/downloads/NotchFlow-Installer.dmg" download>Download DMG</a></li>
+          <li><a href="https://github.com/Nightkilller/NotchFlow/releases/download/v1.0.0/NotchFlow-Installer.dmg" download>Download DMG</a></li>
         </ul>
       </div>
 
@@ -176,14 +180,26 @@
 
         <section class="content-section">
           <div class="prose">
+            <nav class="toc" aria-label="Table of Contents">
+              <div class="toc-title">Table of Contents</div>
+              <ol>
+                <li><a href="#notch-geometry">1. Aligning the Floating Panel with Display Safe Areas</a></li>
+                <li><a href="#speechkit-priming">2. Priming On-Device SpeechKit Recognition</a></li>
+                <li><a href="#normalization">3. Normalization &amp; Length-Adaptive Levenshtein Matching</a></li>
+                <li><a href="#matching-window">4. Deterministic Script Matching Without Backward Jitter</a></li>
+                <li><a href="#persistence-testing">5. Persistent Dimensions, Themes &amp; Unit Testing</a></li>
+                <li><a href="#source-code">Explore the Source Code</a></li>
+              </ol>
+            </nav>
+
             <p>
               Building a teleprompter that feels native to macOS requires solving two distinct engineering problems at once: positioning an unobtrusive borderless window cleanly around MacBook display hardware, and keeping a deterministic reading index synchronized with messy, real-time human speech.
             </p>
             <p>
-              NotchFlow is fully open source under the MIT License. Below is a look at the actual Swift 6, SwiftUI, and AppKit architecture powering NotchFlow under the hood—from display safe-area detection to our Levenshtein-based speech matching pipeline.
+              NotchFlow is fully <a href="/free-teleprompter-mac">free and open source under the MIT License</a>. Below is a look at the actual Swift 6, SwiftUI, and AppKit architecture powering NotchFlow under the hood—from <a href="/notch-teleprompter">display safe-area detection</a> to our Levenshtein-based <a href="/voice-activated-teleprompter-mac">speech matching pipeline</a>.
             </p>
 
-            <h2>1. Aligning the Floating Panel with Display Safe Areas</h2>
+            <h2 id="notch-geometry">1. Aligning the Floating Panel with Display Safe Areas</h2>
             <p>
               Starting on Apple Silicon MacBooks with camera cutouts, <code>NSScreen.safeAreaInsets</code> exposes the exact bezel height occupied by the hardware notch. By pairing a borderless AppKit panel with <code>NSScreen.main</code> metrics and matching continuous corner geometry, NotchFlow docks beneath the camera housing without overlapping menu bar controls—and gracefully centers top-of-screen on external displays where <code>safeAreaInsets.top</code> is zero.
             </p>
@@ -233,7 +249,7 @@
               When your cursor leaves the prompter zone, the window animates into <code>CollapsedNotchView</code> (our 2-line glance mode), keeping screen-shared slides and editors accessible. Hovering back triggers smooth expansion into <code>TeleprompterView</code> with live edge-drag resizing between 380 pt and 950 pt wide.
             </p>
 
-            <h2>2. Priming On-Device SpeechKit Recognition</h2>
+            <h2 id="speechkit-priming">2. Priming On-Device SpeechKit Recognition</h2>
             <p>
               In <code>SpeechRecognitionService</code>, audio flows from <code>AVAudioEngine</code> into <code>SFSpeechAudioBufferRecognitionRequest</code> with <code>shouldReportPartialResults = true</code> and <code>taskHint = .dictation</code>. That gives us streaming token updates mid-sentence rather than waiting for long pauses.
             </p>
@@ -241,7 +257,7 @@
               Technical scripts often contain domain-specific acronyms, product names, or proper nouns that general acoustic models misinterpret. Before starting the audio tap, NotchFlow extracts up to 100 unique normalized words from the loaded script and passes them to <code>request.contextualStrings</code>—dramatically boosting accuracy on custom vocabulary without ever leaving the device.
             </p>
 
-            <h2>3. Normalization &amp; Length-Adaptive Levenshtein Matching</h2>
+            <h2 id="normalization">3. Normalization &amp; Length-Adaptive Levenshtein Matching</h2>
             <p>
               Raw script words and spoken speech transcripts frequently diverge on formatting. In <code>TextNormalizationService</code>, NotchFlow normalizes both sides before comparison:
             </p>
@@ -273,7 +289,7 @@
               Requiring an exact match for short 1&ndash;3 letter words (like <em>"is"</em>, <em>"in"</em>, <em>"on"</em>) prevents false jumps across unrelated prepositions, while allowing 1&ndash;2 character edits on longer words (<em>"synchronization"</em>, <em>"architecture"</em>) keeps tracking resilient to minor accent or transcription differences.
             </p>
 
-            <h2>4. Deterministic Script Matching Without Backward Jitter</h2>
+            <h2 id="matching-window">4. Deterministic Script Matching Without Backward Jitter</h2>
             <p>
               Naive substring matching jumps wildly backward whenever a common phrase repeats earlier in a presentation. <code>ScriptMatchingService</code> prevents jitter using an asymmetric search window configured via <code>SyncConfig</code>:
             </p>
@@ -284,21 +300,37 @@
               <li><strong>Guarded Backward Jumps (<code>minBackwardConsecutiveWords = 4</code>):</strong> Only jumps backward across a script if you deliberately repeat at least four consecutive matching words—such as restarting a paragraph on a fresh take.</li>
             </ul>
 
-            <h2>5. Persistent Dimensions, Themes, and Unit-Tested Reliability</h2>
+            <h2 id="persistence-testing">5. Persistent Dimensions, Themes, and Unit-Tested Reliability</h2>
             <p>
               A utility designed for live speaking cannot afford unpredictable layout resets or regression bugs in text alignment. NotchFlow persists custom reading width (380 pt to 950 pt), height (180 pt to 650 pt), font scaling, Pure Black vs. Studio White theme choice, and Mirror Mode configuration cleanly in local macOS preferences—restoring your exact setup on launch without a cloud account.
             </p>
             <p>
               Because real-time synchronization bugs are subtle, NotchFlow's normalization, Levenshtein matching, and window movement rules are isolated as pure deterministic Swift types covered by 83 automated unit tests. That separation keeps UI state smooth at 60+ fps in SwiftUI while ensuring predictable position advancement even across noisy microphone environments.
             </p>
+            <!-- [TODO] Optional author addition: add Instruments memory footprint / CPU % benchmark table here -->
 
-            <h2>Explore the Source Code</h2>
+            <h2 id="source-code">Explore the Source Code</h2>
             <p>
-              All 83 unit tests and the full Swift package source are open on <a href="https://github.com/Nightkilller/NotchFlow" target="_blank" rel="noopener">NotchFlow's GitHub repository</a>. You can <a href="/">download the compiled NotchFlow DMG for macOS</a> to test the engine locally, <a href="/features">see all NotchFlow features</a>, or read <a href="/blog/what-is-speech-synced-teleprompter">how speech-synced teleprompters compare to fixed-speed timers</a>.
+              All 83 unit tests and the full Swift package source are open on <a href="https://github.com/Nightkilller/NotchFlow" target="_blank" rel="noopener">NotchFlow's GitHub repository</a>. You can <a href="https://github.com/Nightkilller/NotchFlow/releases/download/v1.0.0/NotchFlow-Installer.dmg" download>download the compiled NotchFlow v1.0.0 DMG (131 MB)</a> to test the engine locally, <a href="/teleprompter-for-mac">explore the full Mac overview</a>, <a href="/features">see all NotchFlow features</a>, or read <a href="/blog/what-is-speech-synced-teleprompter">how speech-synced teleprompters compare to fixed-speed timers</a>.
             </p>
           </div>
         </section>
       </main>
+
+      <!-- Footer Guides & Use Cases -->
+      <div data-component="footer-guides" role="navigation" aria-label="Guides and Use Cases">
+        <div class="guides-label">Guides &amp; Use Cases</div>
+        <div class="guides-links">
+          <a href="/notch-teleprompter">Notch Teleprompter for Mac</a>
+          <a href="/voice-activated-teleprompter-mac">Voice-Activated Teleprompter</a>
+          <a href="/free-teleprompter-mac">Free &amp; Open Source Mac Teleprompter</a>
+          <a href="/teleprompter-for-zoom">Teleprompter for Zoom Calls</a>
+          <a href="/teleprompter-for-mac">Teleprompter for Mac Overview</a>
+          <a href="/blog/best-free-teleprompter-apps-for-mac-2026">Best Free Mac Teleprompters (2026)</a>
+          <a href="/blog/keep-eye-contact-on-camera-zoom-calls">Zoom Eye Contact Guide</a>
+          <a href="/blog/building-notch-teleprompter-swiftui">SwiftUI Notch Architecture</a>
+        </div>
+      </div>
 
       <!-- Footer -->
       <footer data-component="footer">

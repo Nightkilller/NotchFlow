@@ -4,34 +4,37 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Google Search Console verification tag (active token preserved) -->
   <meta name="google-site-verification" content="cmNq5LN9cMnfh0UZziVTjHYBW66Mq4pJBawA1ZvgBt8" />
-  <title>NotchFlow: Free Teleprompter for Mac Notch | Open Source</title>
+  <title>Free MacBook Notch Teleprompter | Speech-Synced — NotchFlow</title>
 
-  <meta name="description"
-    content="Free, open source teleprompter for Mac that sits under your MacBook notch and follows your voice. 100% on-device, no cloud. For macOS 14+." />
+  <meta name="description" content="NotchFlow is a free, open source teleprompter for Mac that sits under your MacBook notch and follows your voice. 100% on-device. Download v1.0.0." />
   <meta property="og:site_name" content="NotchFlow" />
-  <meta property="og:title" content="NotchFlow: Free Teleprompter for Mac Notch | Open Source" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Free MacBook Notch Teleprompter | Speech-Synced — NotchFlow" />
   <meta property="og:description"
-    content="Free, open source teleprompter for Mac that sits under your MacBook notch and follows your voice. 100% on-device, no cloud. For macOS 14+." />
+    content="NotchFlow is a free, open source teleprompter for Mac that sits under your MacBook notch and follows your voice. 100% on-device. Download v1.0.0." />
   <meta property="og:image" content="https://notchflow.vercel.app/assets/banner.png" />
-  <meta property="og:image:width" content="1280" />
-  <meta property="og:image:height" content="520" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta property="og:image:alt"
     content="NotchFlow speech-synchronized teleprompter anchored under the MacBook camera notch" />
   <meta property="og:url" content="https://notchflow.vercel.app/" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="NotchFlow: Free Teleprompter for Mac Notch | Open Source" />
+  <meta name="twitter:title" content="Free MacBook Notch Teleprompter | Speech-Synced — NotchFlow" />
   <meta name="twitter:description"
-    content="Free, open source teleprompter for Mac that sits under your MacBook notch and follows your voice. 100% on-device, no cloud. For macOS 14+." />
+    content="NotchFlow is a free, open source teleprompter for Mac that sits under your MacBook notch and follows your voice. 100% on-device. Download v1.0.0." />
   <meta name="twitter:image" content="https://notchflow.vercel.app/assets/banner.png" />
   <meta name="twitter:image:alt"
     content="NotchFlow speech-synchronized teleprompter anchored under the MacBook camera notch" />
   <link rel="canonical" href="https://notchflow.vercel.app/" />
 
+  <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png" />
   <link rel="icon" type="image/png" href="/assets/logo.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet"
@@ -46,104 +49,169 @@
 
   <!-- Structured Data (SoftwareApplication) -->
   <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "NotchFlow",
+  "operatingSystem": "macOS 14+",
+  "applicationCategory": "UtilitiesApplication",
+  "description": "Free, open source speech-synchronized teleprompter anchored under the MacBook camera notch, running 100% on-device via Apple Speech.",
+  "url": "https://notchflow.vercel.app/",
+  "image": "https://notchflow.vercel.app/assets/banner.png",
+  "screenshot": "https://notchflow.vercel.app/assets/banner.png",
+  "downloadUrl": "https://github.com/Nightkilller/NotchFlow/releases/download/v1.0.0/NotchFlow-Installer.dmg",
+  "softwareVersion": "1.0.0",
+  "license": "https://opensource.org/licenses/MIT",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Aditya Gupta",
+    "url": "https://notchflow.vercel.app/about/",
+    "sameAs": [
+      "https://github.com/Nightkilller/NotchFlow"
+    ]
+  }
+}
+  </script>
+
+  <!-- Structured Data (WebSite) -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "NotchFlow",
+  "url": "https://notchflow.vercel.app/"
+}
+  </script>
+
+  <!-- Structured Data (Person) -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Aditya Gupta",
+  "url": "https://notchflow.vercel.app/about/",
+  "sameAs": [
+    "https://github.com/Nightkilller/NotchFlow"
+  ]
+}
+  </script>
+
+  <!-- Structured Data (Homepage FAQPage) -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
     {
-      "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "NotchFlow",
-      "operatingSystem": "macOS 14+",
-      "applicationCategory": "UtilitiesApplication",
-      "description": "Open source speech-synchronized teleprompter anchored under the MacBook camera notch.",
-      "url": "https://notchflow.vercel.app/",
-      "image": "https://notchflow.vercel.app/assets/banner.png",
-      "downloadUrl": "https://github.com/Nightkilller/NotchFlow/releases/tag/v1.0.0",
-      "softwareVersion": "1.0.0",
-      "license": "https://opensource.org/licenses/MIT",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Aditya Gupta"
+      "@type": "Question",
+      "name": "Does NotchFlow work without a notch or on external monitors?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. On notchless Macs and external displays, NotchFlow cleanly anchors top-center with rounded corners."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does any audio leave my Mac?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Never. Voice-activated speech synchronization runs 100% on-device using Apple Speech recognition with zero cloud uploads."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I install the free macOS app?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Download NotchFlow-Installer.dmg (v1.0.0, 131 MB) from GitHub Releases, drag NotchFlow into Applications, and grant microphone access."
       }
     }
-    </script>
+  ]
+}
+  </script>
 
   <!-- Google AdSense -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4982175209260588"
     crossorigin="anonymous"></script>
 
-    <!-- Vercel Web Analytics & Speed Insights -->
-    <script>
-      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-      window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
-    </script>
-    <script defer src="/_vercel/insights/script.js"></script>
-    <script defer src="/_vercel/speed-insights/script.js"></script>
-    <script>
-      (function(){try{var t=localStorage.getItem('notchflow-theme');if(t==='dark'||t==='light'){document.documentElement.setAttribute('data-theme',t);}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches){document.documentElement.setAttribute('data-theme','dark');}else{document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();
-    </script>
-  </head>
-  <body>
-    <div data-component="container">
-      <!-- Top Sticky Navigation -->
-      <header data-component="top">
-        <a href="/" class="brand-link">
-          <img src="/assets/logo-nav.png" alt="NotchFlow macOS notch teleprompter logo" class="brand-logo-img" width="32" height="32" decoding="async" />
-          <span class="brand-name">NotchFlow</span>
-        </a>
+  <!-- Vercel Web Analytics & Speed Insights -->
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+  <script defer src="/_vercel/speed-insights/script.js"></script>
+  <script>
+    (function(){try{var t=localStorage.getItem('notchflow-theme');if(t==='dark'||t==='light'){document.documentElement.setAttribute('data-theme',t);}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches){document.documentElement.setAttribute('data-theme','dark');}else{document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();
+  </script>
+</head>
 
-        <div class="top-actions">
-          <nav data-component="nav-desktop">
-            <ul>
-              <li><a href="/features">Features</a></li>
-              <li><a href="/docs">Docs</a></li>
-              <li><a href="/blog">Blog</a></li>
-              <li><a href="/faq">FAQ</a></li>
-              <li><a href="/about">About</a></li>
-              <li>
-                <a href="/downloads/NotchFlow-Installer.dmg" class="btn" data-slot="cta-button" download>
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square">
-                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                    <polyline points="7 10 12 15 17 10"></polyline>
-                    <line x1="12" y1="15" x2="12" y2="3"></line>
-                  </svg>
-                  <span>Download DMG</span>
-                </a>
-              </li>
-            </ul>
-          </nav>
+<body>
+  <div data-component="container">
+    <!-- Top Sticky Navigation -->
+    <header data-component="top">
+      <a href="/" class="brand-link">
+        <img src="/assets/logo-nav.png" alt="NotchFlow macOS notch teleprompter logo" class="brand-logo-img" width="32"
+          height="32" decoding="async" />
+        <span class="brand-name">NotchFlow</span>
+      </a>
 
-          <button type="button" class="theme-toggle-btn" id="themeToggle" aria-label="Toggle color theme" title="Toggle color theme">
-            <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="5"></circle>
-              <line x1="12" y1="1" x2="12" y2="3"></line>
-              <line x1="12" y1="21" x2="12" y2="23"></line>
-              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-              <line x1="1" y1="12" x2="3" y2="12"></line>
-              <line x1="21" y1="12" x2="23" y2="12"></line>
-              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-            </svg>
-            <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-            </svg>
-          </button>
+      <div class="top-actions">
+        <nav data-component="nav-desktop">
+          <ul>
+            <li><a href="/features">Features</a></li>
+            <li><a href="/docs">Docs</a></li>
+            <li><a href="/blog">Blog</a></li>
+            <li><a href="/faq">FAQ</a></li>
+            <li><a href="/about">About</a></li>
+            <li>
+              <a href="https://github.com/Nightkilller/NotchFlow/releases/download/v1.0.0/NotchFlow-Installer.dmg" class="btn" data-slot="cta-button" download>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                  stroke-linecap="square" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span>Download DMG</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
 
-          <button type="button" data-component="nav-mobile-toggle" id="mobileMenuToggle" aria-label="Toggle navigation">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <line x1="3" y1="12" x2="21" y2="12"></line>
-              <line x1="3" y1="6" x2="21" y2="6"></line>
-              <line x1="3" y1="18" x2="21" y2="18"></line>
-            </svg>
-          </button>
-        </div>
-      </header>
+        <button type="button" class="theme-toggle-btn" id="themeToggle" aria-label="Toggle color theme" title="Toggle color theme">
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" data-component="nav-mobile-toggle" id="mobileMenuToggle" aria-label="Toggle navigation">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </header>
 
     <!-- Mobile Navigation Dropdown -->
-    <div data-component="nav-mobile-menu" id="mobileMenu">
+    <nav data-component="nav-mobile-menu" id="mobileMenu" aria-label="Mobile Navigation">
       <ul>
         <li><a href="/">Home</a></li>
         <li><a href="/features">Features</a></li>
@@ -153,9 +221,9 @@
         <li><a href="/about">About</a></li>
         <li><a href="/contact">Contact</a></li>
         <li><a href="https://github.com/Nightkilller/NotchFlow" target="_blank" rel="noopener">GitHub</a></li>
-        <li><a href="/downloads/NotchFlow-Installer.dmg" download>Download DMG</a></li>
+        <li><a href="https://github.com/Nightkilller/NotchFlow/releases/download/v1.0.0/NotchFlow-Installer.dmg" download>Download DMG (v1.0.0)</a></li>
       </ul>
-    </div>
+    </nav>
 
     <!-- Main Content Flow -->
     <main data-component="content">
@@ -165,36 +233,37 @@
           <a href="https://github.com/Nightkilller/NotchFlow/releases/tag/v1.0.0" target="_blank" rel="noopener"
             data-slot="releases">
             <span class="dot">●</span>
-            <span>v1.0.0 for macOS 14 & 15</span>
+            <span>v1.0.0 for macOS 14 &amp; 15</span>
             <span>→</span>
           </a>
 
-          <h1>Speech-synchronized teleprompter for MacBook</h1>
+          <h1>Speech-synchronized teleprompter for MacBook notch</h1>
 
           <p>
-            Anchored directly under your camera notch. Voice-synced, 100% on-device.
+            NotchFlow is a free and open source teleprompter for Mac that docks directly under your MacBook notch, keeps natural eye contact on Zoom or YouTube, and runs speech-synced 100% on-device.
           </p>
 
           <div data-slot="hero-actions">
-            <a href="./downloads/NotchFlow-Installer.dmg" data-slot="primary-btn" download>
+            <a href="https://github.com/Nightkilller/NotchFlow/releases/download/v1.0.0/NotchFlow-Installer.dmg" data-slot="primary-btn" download>
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
-                stroke-linecap="square">
+                stroke-linecap="square" aria-hidden="true">
                 <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                 <polyline points="7 10 12 15 17 10"></polyline>
                 <line x1="12" y1="15" x2="12" y2="3"></line>
               </svg>
-              <span>Download for macOS (DMG)</span>
+              <span>Download DMG (v1.0.0 · 131 MB)</span>
             </a>
 
             <a href="https://github.com/Nightkilller/NotchFlow" target="_blank" rel="noopener"
               data-slot="secondary-btn">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path
                   d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
               </svg>
               <span>View on GitHub</span>
             </a>
           </div>
+          <p class="download-meta">Version v1.0.0 &bull; 131 MB Universal Apple Silicon DMG &bull; MIT License &bull; Last updated December 4, 2026</p>
 
           <!-- Terminal Tabs Installation Box -->
           <div data-slot="installation">
@@ -216,12 +285,12 @@
                 <div data-slot="panel" data-panel="dmg" class="active">
                   <button type="button" data-slot="command" id="downloadDmgTrigger" title="Click to download DMG">
                     <span data-slot="command-script">
-                      <span data-slot="highlight">open</span> ./downloads/NotchFlow-Installer.dmg
+                      <span data-slot="highlight">open</span> NotchFlow-Installer.dmg
                     </span>
                     <span data-component="copy-status" id="dmgDownloadStatus">
                       <span data-slot="copy">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                          stroke-width="2">
+                          stroke-width="2" aria-hidden="true">
                           <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                           <polyline points="7 10 12 15 17 10"></polyline>
                           <line x1="12" y1="15" x2="12" y2="3"></line>
@@ -229,7 +298,7 @@
                       </span>
                       <span data-slot="check">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                          stroke-width="2">
+                          stroke-width="2" aria-hidden="true">
                           <polyline points="20 6 9 17 4 12"></polyline>
                         </svg>
                       </span>
@@ -238,23 +307,24 @@
                 </div>
 
                 <!-- Brew Tab -->
+                <!-- [TODO] Confirm Homebrew cask submission: https://formulae.brew.sh/api/cask/notchflow.json currently returns 404 -->
                 <div data-slot="panel" data-panel="brew">
                   <button type="button" data-slot="command" class="copyable-command"
                     data-code="brew install --cask notchflow">
                     <span data-slot="command-script">
-                      <span data-slot="highlight">brew</span> install --cask notchflow
+                      <span data-slot="highlight">brew</span> install --cask notchflow <span style="opacity:0.65;font-size:12px;">[TODO: pending cask]</span>
                     </span>
                     <span data-component="copy-status">
                       <span data-slot="copy">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                          stroke-width="2">
+                          stroke-width="2" aria-hidden="true">
                           <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
                           <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
                         </svg>
                       </span>
                       <span data-slot="check">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                          stroke-width="2">
+                          stroke-width="2" aria-hidden="true">
                           <polyline points="20 6 9 17 4 12"></polyline>
                         </svg>
                       </span>
@@ -272,14 +342,14 @@
                     <span data-component="copy-status">
                       <span data-slot="copy">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                          stroke-width="2">
+                          stroke-width="2" aria-hidden="true">
                           <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
                           <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
                         </svg>
                       </span>
                       <span data-slot="check">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                          stroke-width="2">
+                          stroke-width="2" aria-hidden="true">
                           <polyline points="20 6 9 17 4 12"></polyline>
                         </svg>
                       </span>
@@ -293,25 +363,25 @@
       </section>
 
       <!-- Video Showcase Section -->
-      <section data-component="video" id="demo">
-        <video id="promoVideo" loop muted playsinline preload="none" poster="/assets/banner.webp">
+      <section data-component="video" id="demo" aria-label="NotchFlow macOS Teleprompter Demo Video">
+        <video id="promoVideo" width="1280" height="520" loop muted playsinline preload="none" poster="/assets/banner.webp">
           <source src="/videos/overview.mp4" type="video/mp4" />
           Your browser does not support the video tag.
         </video>
         <button type="button" class="video-center-play" id="centerPlayBtn" aria-label="Play demo video">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M8 5v14l11-7z" />
           </svg>
           <span>Play Demo</span>
         </button>
         <div class="video-overlay-bar">
-          <button class="video-action-btn" id="playBtn" title="Play / Pause" aria-label="Play or pause">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+          <button type="button" class="video-action-btn" id="playBtn" title="Play / Pause" aria-label="Play or pause">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M6 4h4v16H6V4zm8 0h4v16h-4V4z" />
             </svg>
           </button>
-          <button class="video-action-btn" id="muteBtn" title="Mute / Unmute" aria-label="Mute or unmute">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+          <button type="button" class="video-action-btn" id="muteBtn" title="Mute / Unmute" aria-label="Mute or unmute">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path
                 d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z" />
             </svg>
@@ -322,8 +392,8 @@
       <!-- Core Features Section -->
       <section data-component="what" id="features">
         <div data-slot="section-title">
-          <h2>Features</h2>
-          <p>Natural eye contact during every presentation.</p>
+          <h2>Speech-Synced Teleprompter Features</h2>
+          <p>Natural eye contact during Zoom calls, presentations, and recordings.</p>
         </div>
 
         <ul>
@@ -331,36 +401,36 @@
             <span>[*]</span>
             <div>
               <strong>Speech Sync</strong>
-              <span>Matches your cadence in real time and pauses when you stop.</span>
+              <span>Matches your cadence in real time and pauses when you stop. <a href="/voice-activated-teleprompter-mac">How voice sync works</a>.</span>
             </div>
           </li>
           <li>
             <span>[*]</span>
             <div>
               <strong>Notch Anchor</strong>
-              <span>Docks below the camera lens so your gaze stays forward.</span>
+              <span>Docks below the MacBook notch so your gaze stays forward. <a href="/notch-teleprompter">Explore notch alignment</a>.</span>
             </div>
           </li>
           <li>
             <span>[*]</span>
             <div>
               <strong>On-Device AI</strong>
-              <span>Powered by Apple Neural Engine. Zero latency, 100% offline.</span>
+              <span>Powered by Apple Speech &amp; Neural Engine. Zero latency, 100% offline.</span>
             </div>
           </li>
           <li>
             <span>[*]</span>
             <div>
               <strong>Fluid Resize</strong>
-              <span>Live border dragging from 380px to 950px on the fly.</span>
+              <span>Live border dragging from 380px to 950px for <a href="/teleprompter-for-zoom">Zoom calls &amp; YouTube</a>.</span>
             </div>
           </li>
         </ul>
 
         <div class="what-actions">
-          <a href="./downloads/NotchFlow-Installer.dmg" data-slot="primary-btn" download>
-            <span>Download NotchFlow (DMG)</span>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <a href="https://github.com/Nightkilller/NotchFlow/releases/download/v1.0.0/NotchFlow-Installer.dmg" data-slot="primary-btn" download>
+            <span>Download NotchFlow (DMG · 131 MB)</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <path d="M5 12h14M12 5l7 7-7 7" />
             </svg>
           </a>
@@ -373,8 +443,8 @@
       <!-- Technical Specs / Architecture Section -->
       <section data-component="growth" id="architecture">
         <div data-slot="section-title">
-          <h2>Architecture</h2>
-          <p>Native SwiftUI built for Apple Silicon.</p>
+          <h2>Native SwiftUI &amp; On-Device Architecture</h2>
+          <p>Free and open source MIT teleprompter built for Apple Silicon.</p>
         </div>
 
         <div data-component="growth-stats">
@@ -408,7 +478,7 @@
               <strong>Engine</strong>
             </div>
             <div class="stat-metric-number">SwiftUI</div>
-            <p class="stat-metric-desc">Pure native framework for macOS Sonoma & Sequoia.</p>
+            <p class="stat-metric-desc">Pure native framework for macOS Sonoma &amp; Sequoia.</p>
             <div data-component="stat-illustration">
               [ APPLE SILICON M1-M4 ]
             </div>
@@ -436,59 +506,59 @@
       <!-- FAQ Section -->
       <section data-component="faq" id="faq">
         <div data-slot="section-title">
-          <h2>FAQ</h2>
-          <p>Common questions about NotchFlow.</p>
+          <h2>NotchFlow Teleprompter FAQ</h2>
+          <p>Answers on notch anchoring, offline privacy, and macOS installation.</p>
         </div>
 
         <ul>
           <li class="faq-node" data-state="closed">
             <button type="button" data-slot="faq-question">
               <svg class="faq-icon" data-slot="faq-icon-plus" width="16" height="16" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2">
+                stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <path d="M12 5v14M5 12h14"></path>
               </svg>
               <svg class="faq-icon" data-slot="faq-icon-minus" width="16" height="16" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2">
+                stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <path d="M5 12h14"></path>
               </svg>
-              <span data-slot="faq-question-text">Works without a notch or on external monitors?</span>
+              <span data-slot="faq-question-text">Does NotchFlow work without a notch or on external monitors?</span>
             </button>
             <div data-slot="faq-answer">
-              Yes. On notchless Macs and external displays, NotchFlow cleanly anchors top-center.
+              Yes. On notchless Macs and external displays, NotchFlow cleanly anchors top-center with rounded corners.
             </div>
           </li>
 
           <li class="faq-node" data-state="closed">
             <button type="button" data-slot="faq-question">
               <svg class="faq-icon" data-slot="faq-icon-plus" width="16" height="16" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2">
+                stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <path d="M12 5v14M5 12h14"></path>
               </svg>
               <svg class="faq-icon" data-slot="faq-icon-minus" width="16" height="16" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2">
+                stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <path d="M5 12h14"></path>
               </svg>
               <span data-slot="faq-question-text">Does any audio leave my Mac?</span>
             </button>
             <div data-slot="faq-answer">
-              Never. Speech recognition runs strictly on-device using Apple SpeechKit.
+              Never. Voice-activated speech synchronization runs 100% on-device using Apple Speech recognition with zero cloud uploads.
             </div>
           </li>
 
           <li class="faq-node" data-state="closed">
             <button type="button" data-slot="faq-question">
               <svg class="faq-icon" data-slot="faq-icon-plus" width="16" height="16" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2">
+                stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <path d="M12 5v14M5 12h14"></path>
               </svg>
               <svg class="faq-icon" data-slot="faq-icon-minus" width="16" height="16" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2">
+                stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <path d="M5 12h14"></path>
               </svg>
-              <span data-slot="faq-question-text">How do I install the app?</span>
+              <span data-slot="faq-question-text">How do I install the free macOS app?</span>
             </button>
             <div data-slot="faq-answer">
-              Download the DMG, drag NotchFlow into Applications, and grant microphone access.
+              Download NotchFlow-Installer.dmg (v1.0.0, 131 MB) from GitHub Releases, drag NotchFlow into Applications, and grant microphone access.
             </div>
           </li>
         </ul>
@@ -503,21 +573,21 @@
         <div data-slot="zen-cta-copy">
           <strong>Present with confidence.</strong>
           <p>
-            Download NotchFlow for macOS or inspect the code on GitHub.
+            Download NotchFlow v1.0.0 (131 MB DMG) for macOS 14+ or inspect the MIT source code on GitHub.
           </p>
           <div style="display: flex; gap: 14px; flex-wrap: wrap;">
-            <a href="./downloads/NotchFlow-Installer.dmg" data-slot="primary-btn" download>
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <a href="https://github.com/Nightkilller/NotchFlow/releases/download/v1.0.0/NotchFlow-Installer.dmg" data-slot="primary-btn" download>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
                 <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                 <polyline points="7 10 12 15 17 10"></polyline>
                 <line x1="12" y1="15" x2="12" y2="3"></line>
               </svg>
-              <span>Download DMG</span>
+              <span>Download DMG (v1.0.0 · 131 MB)</span>
             </a>
             <a href="https://github.com/Nightkilller/NotchFlow" target="_blank" rel="noopener"
               data-slot="secondary-btn">
-              <span>GitHub</span>
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <span>View MIT Source on GitHub</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <path d="M5 12h14M12 5l7 7-7 7" />
               </svg>
             </a>
@@ -540,35 +610,49 @@
           <button type="submit" id="emailSubmitBtn">Subscribe</button>
         </form>
       </section>
+    </main>
 
-      </main>
-
-      <!-- Footer Grid Cells -->
-      <footer data-component="footer">
-        <div data-slot="cell"><a href="/features">Features</a></div>
-        <div data-slot="cell"><a href="/docs">Docs</a></div>
-        <div data-slot="cell"><a href="/blog">Blog</a></div>
-        <div data-slot="cell"><a href="/faq">FAQ</a></div>
-        <div data-slot="cell"><a href="/about">About</a></div>
-      </footer>
-
-      <!-- Legal & Copyright Bar -->
-      <div data-component="legal">
-        <span>&copy; 2026 NotchFlow</span>
-        <a href="/privacy-policy">Privacy Policy</a>
-        <a href="/terms">Terms</a>
-        <a href="/contact">Contact</a>
-        <a href="https://github.com/Nightkilller/NotchFlow" target="_blank" rel="noopener">GitHub</a>
-      </div>
-
-      <!-- Subtle Patent-Style Watermark -->
-      <div class="patent-watermark">
-        <span>Created by Aditya Gupta with 🧠</span>
+    <!-- Footer Guides & Use Cases -->
+    <div data-component="footer-guides" role="navigation" aria-label="Guides and Use Cases">
+      <div class="guides-label">Guides &amp; Use Cases</div>
+      <div class="guides-links">
+        <a href="/notch-teleprompter">Notch Teleprompter for Mac</a>
+        <a href="/voice-activated-teleprompter-mac">Voice-Activated Teleprompter</a>
+        <a href="/free-teleprompter-mac">Free &amp; Open Source Mac Teleprompter</a>
+        <a href="/teleprompter-for-zoom">Teleprompter for Zoom Calls</a>
+        <a href="/teleprompter-for-mac">Teleprompter for Mac Overview</a>
+        <a href="/blog/best-free-teleprompter-apps-for-mac-2026">Best Free Mac Teleprompters (2026)</a>
+        <a href="/blog/keep-eye-contact-on-camera-zoom-calls">Zoom Eye Contact Guide</a>
+        <a href="/blog/building-notch-teleprompter-swiftui">SwiftUI Notch Architecture</a>
       </div>
     </div>
 
-    <script defer src="/theme.js"></script>
-    <script defer src="/script.js"></script>
-  </body>
+    <!-- Footer Grid Cells -->
+    <footer data-component="footer">
+      <div data-slot="cell"><a href="/features">Features</a></div>
+      <div data-slot="cell"><a href="/docs">Docs</a></div>
+      <div data-slot="cell"><a href="/blog">Blog</a></div>
+      <div data-slot="cell"><a href="/faq">FAQ</a></div>
+      <div data-slot="cell"><a href="/about">About</a></div>
+    </footer>
+
+    <!-- Legal & Copyright Bar -->
+    <div data-component="legal">
+      <span>&copy; 2026 NotchFlow</span>
+      <a href="/privacy-policy">Privacy Policy</a>
+      <a href="/terms">Terms</a>
+      <a href="/contact">Contact</a>
+      <a href="https://github.com/Nightkilller/NotchFlow" target="_blank" rel="noopener">GitHub</a>
+    </div>
+
+    <!-- Subtle Patent-Style Watermark -->
+    <div class="patent-watermark">
+      <span>Created by Aditya Gupta with 🧠</span>
+    </div>
+  </div>
+
+  <script defer src="/theme.js"></script>
+  <script defer src="/script.js"></script>
+</body>
 
 </html>
