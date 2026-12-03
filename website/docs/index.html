@@ -25,7 +25,8 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" media="print" onload="this.media='all'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" /></noscript>
     <link rel="stylesheet" href="/styles.css" />
     <link rel="stylesheet" href="/page.css" />
     <!-- Google AdSense -->
@@ -66,7 +67,7 @@
   <body>
     <div data-component="container">
       <!-- Navigation -->
-      <section data-component="top">
+      <header data-component="top">
         <a href="/" class="brand-link">
           <img src="/assets/logo-nav.png" alt="NotchFlow macOS notch teleprompter logo" class="brand-logo-img" width="32" height="32" decoding="async" />
           <span class="brand-name">NotchFlow</span>
@@ -115,7 +116,7 @@
             </svg>
           </button>
         </div>
-      </section>
+      </header>
 
       <!-- Mobile Dropdown Menu -->
       <div data-component="nav-mobile-menu" id="mobileMenu">
@@ -132,7 +133,7 @@
         </ul>
       </div>
 
-      <div data-component="content">
+      <main data-component="content">
         <section class="page-header">
           <nav class="breadcrumb" aria-label="Breadcrumb">
             <a href="/">Home</a> <span class="sep">/</span> <span class="current">Docs</span>
@@ -180,7 +181,7 @@
             </a>
           </div>
         </section>
-      </div>
+      </main>
 
       <!-- Footer -->
       <footer data-component="footer">
